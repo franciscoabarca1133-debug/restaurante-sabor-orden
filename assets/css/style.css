@@ -1,3 +1,13 @@
+body {
+    background-color: #000000; /* Fondo negro total */
+    color: #ffffff; /* Letras blancas para que se vean */
+}
+
+/* Para que los títulos resalten en blanco */
+h1, h2, h3, h4, h5 {
+    color: #ffffff;
+}
+
 /* Unificar el tamaño de las imágenes */
 .card-img-top {
     width: 100%;
