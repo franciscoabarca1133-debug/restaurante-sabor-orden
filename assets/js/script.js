@@ -17,4 +17,11 @@ function procesarReserva() {
         mensaje.style.color = "green";
         mensaje.style.fontSize = "1.2rem";
     }
+    function mostrarConfirmacion() {
+    // Esta es la alerta que aparecerá en pantalla
+    alert("¡Su reserva está confirmada! Lo esperamos en Sabor & Orden.");
+}
+}function mostrarConfirmacion() {
+    // Esta es la alerta que aparecerá en pantalla
+    alert("¡Su reserva está confirmada! Lo esperamos en Sabor & Orden.");
 }
